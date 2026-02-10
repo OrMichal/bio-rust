@@ -1,6 +1,6 @@
-use crate::prelude::RnaType;
+use crate::prelude::Rna;
 
 #[allow(dead_code)]
 pub trait Transcribe {
-    fn transcribe(&self) -> RnaType;
+    fn transcribe(&self) -> Rna;
 }
