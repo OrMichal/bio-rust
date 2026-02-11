@@ -7,7 +7,6 @@ impl NucleotideSequence {
         if input.chars().all(|c| matches!(c, 'A' | 'C' | 'G' | 'T' | 'U')) {
             Ok(Self(
                     input.chars()
-                    .into_iter()
                     .map(|c| Nucleotide::from_char(c).unwrap())
                     .collect::<Vec<Nucleotide>>()
             ))

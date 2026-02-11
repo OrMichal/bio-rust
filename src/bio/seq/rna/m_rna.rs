@@ -25,4 +25,8 @@ impl Rna {
     pub fn as_str(&self) -> String {
         self.0.as_str()
     }
+
+    pub fn get_kind(&self) -> &RnaKind {
+        &self.1
+    }
 }
